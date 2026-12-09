@@ -53,3 +53,11 @@ rsconnect/
 src/*.o
 src/*.so
 src/*.dll
+
+# data (download separately, see README)
+ibtracs*.csv
+
+# regenerated when you knit
+figs/
+tables/
+typhoon_par_cleaned.csv
